@@ -96,6 +96,7 @@ WHERE e.PATIENT IN (
 )
 GROUP BY e.ENCOUNTERCLASS
 ORDER BY TotalEncounters DESC;
+```
 
 ## Healthcare Encounter Utilization Dashboard
 
