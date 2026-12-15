@@ -96,3 +96,34 @@ WHERE e.PATIENT IN (
 )
 GROUP BY e.ENCOUNTERCLASS
 ORDER BY TotalEncounters DESC;
+
+## Healthcare Encounter Utilization Dashboard
+
+An Excel dashboard was developed to visualize encounter volumes, summarize key performance indicators (KPIs), and communicate actionable healthcare utilization insights.
+
+![Healthcare Encounter Utilization Dashboard](Healthcare_Encounter_Dashboard.png)
+
+### Key Performance Indicators
+
+- **Total Encounters:** 53,346
+- **Highest-Volume Encounter Type:** Wellness
+- **Top Two Encounter Types' Share:** 71.3%
+
+### Key Findings
+
+- Wellness encounters represented the highest volume, with 19,106 encounters.
+- Ambulatory encounters followed closely, with 18,936 encounters.
+- Wellness and ambulatory encounters collectively accounted for 71.3% of total utilization.
+- These findings can support staffing decisions, resource allocation, and operational capacity planning.
+
+### Excel Skills Demonstrated
+
+- KPI development
+- SUM, MAX, INDEX, MATCH, and LARGE functions
+- Data visualization
+- Dashboard design
+- Business insight development
+
+### Download Dashboard
+
+[View Excel Dashboard](Healthcare_Encounter_Utilization_Dashboard.xlsx)
